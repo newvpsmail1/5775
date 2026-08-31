@@ -1,0 +1,8 @@
+{
+  "name": "Remix بازرگانی نجفی - قطعات BMW",
+  "description": "فروشگاه تخصصی لوازم یدکی و قطعات اورجینال BMW با پالت رنگی شیشه‌ای زمردی و مدرن",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
